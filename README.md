@@ -25,10 +25,17 @@
 
 ---
 
-## 🚀 Mecânicas e Funcionalidades
+## ⚙️ Mecânicas e Funcionalidades
 
 ### Já Implementadas:
 - [x] Movimentação do jogador no eixo X (Esquerda/Direita).
 - [x] Gerador automático de obstáculos (*Spawner*).
 - [x] Detecção de colisão com tag `Obstacle`.
 - [x] Tela de *Game Over* e pontuação por tempo.
+
+### Em Desenvolvimento:
+- [ ] Sistema de power-ups de velocidade.
+- [ ] Menu inicial de início de jogo.
+- [ ] Efeitos sonoros de colisão.
+
+---
