@@ -19,8 +19,8 @@
 
 | Integrante | Função Principal | Branch de Trabalho |
 | :--- | :--- | :--- |
-| **[Rômulo 1]** | Programador de Gameplay | `feature-jogador` |
-| **[Giovana 2]** | Programador de Movimentação | `feature-obstaculos` |
+| **[Rômulo 1]** | Programador de Gameplay | `feature-obstaculos` |
+| **[Giovana 2]** | Programador de Movimentação | `feature-jogador` |
 | **[Marcelo 3]** | Programador de Interface | `feature-interface` |
 
 ---
