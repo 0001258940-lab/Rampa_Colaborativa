@@ -1,2 +1,8 @@
-# Rampa_Colaborativa
-VERSIONAMENTO E COLABORAÇÃO: Projeto Rampa Colaborativa
+# 🕹️Rampa_Colaborativa
+### Desenvolvido na Unity Engine
+### Desenvolvido por Giovana, Rômulo e Marcelo
+
+
+---
+## 🛠️ Informações Técnicas
+---
